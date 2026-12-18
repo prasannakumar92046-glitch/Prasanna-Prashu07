@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Prasanna@Prashu07&theme=tokyonight"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=tokyonight"/>
 </p>
 
 ### 🚀 My Projects
