@@ -93,3 +93,34 @@ Analysis History • Evidence Reports • Wikipedia API Integration
 </td>
 </tr>
 </table>
+
+<!-- GitHub Statistics -->
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=prasannakumar92046-glitch&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=tokyonight&hide_border=true"/>
+</p>
+
+<!-- Contribution Graph -->
+<h2 align="center">📈 Contribution Graph</h2>
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prasannakumar92046-glitch&theme=tokyo-night&hide_border=true&area=true"/>
+</p>
+
+<!-- Connect -->
+<h2 align="center">🌐 Connect With Me</h2>
+
+<p align="center">
+<a href="https://github.com/prasannakumar92046-glitch">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+<!-- Visitor Counter -->
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=prasannakumar92046-glitch&color=blueviolet&style=for-the-badge&label=PROFILE+VISITORS"/>
+</p>
+
+<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
