@@ -92,11 +92,11 @@ An AI-powered Wikipedia article quality analysis platform featuring semantic ana
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prasannakumar92046-glitch&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prasannakumar92046-glitch&show_icons=true&theme=merko&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasannakumar92046-glitch&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasannakumar92046-glitch&layout=compact&theme=merko&hide_border=true"/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=tokyonight&hide_border=true"/>
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=merko&hide_border=true"/>
 
 </div>
 
@@ -110,7 +110,7 @@ An AI-powered Wikipedia article quality analysis platform featuring semantic ana
 <a href="https://github.com/prasannakumar92046-glitch">
 
 <img
-src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=prasannakumar92046-glitch&theme=tokyo-night&hide_border=true&area=true&custom_title=Prasanna's%20GitHub%20Activity"
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=prasannakumar92046-glitch&theme=redical&hide_border=true&area=true&custom_title=Prasanna's%20GitHub%20Activity"
 width="100%"
 alt="GitHub Contribution Graph"
 />
