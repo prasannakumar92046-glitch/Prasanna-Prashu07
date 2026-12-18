@@ -102,12 +102,19 @@ Analysis History • Evidence Reports • Wikipedia API Integration
 <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=tokyonight&hide_border=true"/>
 </p>
 
-<!-- Contribution Graph -->
-<h2 align="center">📈 Contribution Graph</h2>
+
+<h2 align="center">📈 My GitHub Activity</h2>
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=prasannakumar92046-glitch&theme=tokyo-night&hide_border=true&area=true"/>
+  <a href="https://github.com/prasannakumar92046-glitch">
+    <img
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=prasannakumar92046-glitch&theme=tokyo-night&hide_border=true&area=true"
+      alt="GitHub Activity Graph"
+      width="100%"
+    />
+  </a>
 </p>
+
 
 <!-- Connect -->
 <h2 align="center">🌐 Connect With Me</h2>
