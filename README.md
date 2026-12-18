@@ -92,11 +92,11 @@ An AI-powered Wikipedia article quality analysis platform featuring semantic ana
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prasannakumar92046-glitch&show_icons=true&theme=gruvbox&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=prasannakumar92046-glitch&show_icons=true&theme=catppuccin_mocha&hide_border=true"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasannakumar92046-glitch&layout=compact&theme=onedark&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasannakumar92046-glitch&layout=compact&theme=catppuccin_mocha&hide_border=true"/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=nord&hide_border=true"/>
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=catppuccin_mocha&hide_border=true"/>
 
 </div>
 
