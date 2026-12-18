@@ -25,34 +25,63 @@
 <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js,git,github,vscode"/>
 </p>
 
+
+<!-- Featured Projects -->
+<h2 align="center">🚀 Featured Projects</h2>
+
+<table align="center">
+<tr>
+<td width="50%">
+<h3 align="center">📚 BookHive</h3>
+<p align="center">
+A digital library project focused on making book discovery and management easier.
+<br><br>
+<a href="https://github.com/prasannakumar92046-glitch/bookhive">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+</td>
+
+<td width="50%">
+<h3 align="center">🌐 Personal Portfolio</h3>
+<p align="center">
+A personal website showcasing my skills, projects and developer journey.
+<br><br>
+<a href="https://github.com/prasannakumar92046-glitch/Personal-Portfolio">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+</td>
+</tr>
+</table>
+
+<!-- GitHub Statistics -->
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prasannakumar92046-glitch&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=prasannakumar92046-glitch&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=tokyonight&hide_border=true"/>
 </p>
+
+<!-- Contribution Graph -->
+<h2 align="center">📈 Contribution Graph</h2>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=prasannakumar92046-glitch&theme=tokyo-night&hide_border=true&area=true"/>
 </p>
 
-### 🚀 My Projects
+<!-- Connect -->
+<h2 align="center">🌐 Connect With Me</h2>
 
-- 🔹 WikiQuality-AI – AI-Powered Wikipedia Knowledge Quality & Completeness Platform
-- 🔹 bookhive  – A digital library platform designed to make book discovery and management easier through a user-friendly interface.
-- 🔹 Personal-Portfolio – A personal portfolio website showcasing my technical skills,projects, achievements, and developer journey.
-
-### 🌐 Connect With Me
-
-<p>
-<a href="https://www.linkedin.com/in/prasanna-kumar-382471347">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="mailto:prasannakumar92046@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
+<p align="center">
+<a href="https://github.com/prasannakumar92046-glitch">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 </p>
 
----
+<!-- Visitor Counter -->
 <p align="center">
-  ⭐ Thanks for visiting my profile!
+<img src="https://komarev.com/ghpvc/?username=prasannakumar92046-glitch&color=blueviolet&style=for-the-badge&label=PROFILE+VISITORS"/>
 </p>
+
+<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
