@@ -102,13 +102,23 @@ An AI-powered Wikipedia article quality analysis platform featuring semantic ana
 
 ---
 
-## 📈 Contribution Activity
+
+<h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=prasannakumar92046-glitch&theme=tokyo-night&hide_border=true&area=true"/>
+<a href="https://github.com/prasannakumar92046-glitch">
+
+<img
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=prasannakumar92046-glitch&theme=tokyo-night&hide_border=true&area=true&custom_title=Prasanna's%20GitHub%20Activity"
+width="100%"
+alt="GitHub Contribution Graph"
+/>
+
+</a>
 
 </div>
+
 
 ---
 
