@@ -96,7 +96,7 @@ An AI-powered Wikipedia article quality analysis platform featuring semantic ana
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasannakumar92046-glitch&layout=compact&theme=onedark&hide_border=true"/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=synthwave&hide_border=true"/>
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=Nord&hide_border=true"/>
 
 </div>
 
@@ -110,7 +110,7 @@ An AI-powered Wikipedia article quality analysis platform featuring semantic ana
 <a href="https://github.com/prasannakumar92046-glitch">
 
 <img
-src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=prasannakumar92046-glitch&theme=transparent&hide_border=true&area=true&custom_title=Prasanna's%20GitHub%20Activity"
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=prasannakumar92046-glitch&theme=Nord&hide_border=true&area=true&custom_title=Prasanna's%20GitHub%20Activity"
 width="100%"
 alt="GitHub Contribution Graph"
 />
