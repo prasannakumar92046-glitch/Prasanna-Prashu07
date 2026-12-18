@@ -25,14 +25,14 @@
 <img src="https://skillicons.dev/icons?i=c,cpp,python,java,html,css,js,git,github,vscode"/>
 </p>
 
-### 📊 GitHub Statistics
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=codex19-ef0d&show_icons=true&theme=tokyonight"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=prasannakumar92046-glitch&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=tokyonight"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prasannakumar92046-glitch&theme=tokyonight&hide_border=true" />
 </p>
 
 ### 🚀 My Projects
