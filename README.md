@@ -28,7 +28,7 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Prasanna@Prashu07&show_icons=true&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api?username=prasannakumar92046-6998&show_icons=true&theme=tokyonight"/>
 </p>
 
 <p align="center">
@@ -37,14 +37,14 @@
 
 ### 🚀 My Projects
 
-- 🔹 Project 1 – Add your project description
-- 🔹 Project 2 – Add your project description
-- 🔹 Project 3 – Add your project description
+- 🔹 WikiQuality-AI – AI-Powered Wikipedia Knowledge Quality & Completeness Platform
+- 🔹 bookhive  – A digital library platform designed to make book discovery and management easier through a user-friendly interface.
+- 🔹 Personal-Portfolio – A personal portfolio website showcasing my technical skills,projects, achievements, and developer journey.
 
 ### 🌐 Connect With Me
 
 <p>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/prasanna-kumar-382471347">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
 </a>
 <a href="mailto:prasannakumar92046@gmail.com">
